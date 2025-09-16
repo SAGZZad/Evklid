@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Подключаем Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./style/normolize.css">
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <header class="header">
+        <button class="burger">
+            <div class="burger__line"></div>
+            <div class="burger__line"></div>
+            <div class="burger__line"></div>
+        </button>
+        
+        <a class="header__logo" href="">
+            <img src="/img/Logo.svg" alt="Logo">
+        </a>
+        
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-list__item">
+                    <a class="nav-list__item__link" href="">О нас</a>
+                </li>
+                <li class="nav-list__item">
+                    <a class="nav-list__item__link" href="">Этапы</a>
+                </li>
+                <li class="nav-list__item">
+                    <a class="nav-list__item__link" href="">Вопросы</a>
+                </li>
+                <li class="nav-list__item">
+                    <a class="nav-list__item__link" href="">Оставить заявку</a>
+                </li>
+            </ul>
+        </nav>
+        
+        <button class="header__search">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="7.56126" height="1.89031" transform="matrix(0.713342 0.700816 -0.713342 0.700816 18.6064 17.3762)" fill="black"/>
+                <path d="M10.9648 1C16.4852 1 20.9306 5.39189 20.9307 10.7725C20.9307 16.1531 16.4852 20.5449 10.9648 20.5449C5.44461 20.5448 1 16.153 1 10.7725C1.00008 5.39199 5.44466 1.00016 10.9648 1Z" stroke="black" stroke-width="2"/>
+            </svg>
+        </button>
+        
+        <!-- Затемнение фона -->
+        <div class="overlay"></div>
+
+        <!-- Мобильное меню -->
+        <div class="mobile-menu">
+            <ul class="mobile-nav-list">
+                <li class="mobile-nav-list__item">
+                    <a class="mobile-nav-list__item__link" href="">О нас</a>
+                </li>
+                <li class="mobile-nav-list__item">
+                    <a class="mobile-nav-list__item__link" href="">Этапы</a>
+                </li>
+                <li class="mobile-nav-list__item">
+                    <a class="mobile-nav-list__item__link" href="">Вопросы</a>
+                </li>
+                <li class="mobile-nav-list__item">
+                    <a class="mobile-nav-list__item__link" href="">Оставить заявку</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="overlay"></div>
+
+    <main class="main">
+        <section class="hero">
+            <!-- Swiper контейнер -->
+            <div class="swiper-container">
+                <div class="swiper-wrapper">
+                    <!-- Слайды с разными фонами -->
+                    <div class="swiper-slide" style="background-image: url('./img/low-angle-photo-of-balconies-2462015.jpg');"></div>
+                    <div class="swiper-slide" style="background-image: url('./img/hero-pic-1920-2.png');"></div>
+                    <div class="swiper-slide" style="background-image: url('./img/hero-pic-1920-3.png');"></div>
+                </div>
+                
+                <!-- Навигационные кнопки -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                
+                <!-- Пагинация -->
+                <div class="swiper-pagination"></div>
+            </div>
+            
+            <div class="hero__content">
+                <h1 class="hero__title">Проектные решения любой сложности</h1>
+                <p class="hero__description">Есть над чем задуматься: базовые сценарии поведения пользователей и по сей день остаются уделом проектантов</p>
+                <button class="hero__button">Заказать расчёт</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+    </footer>
+
+    <!-- Подключаем Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/swiper-init.js"></script>
+    <script src="./js/burger-menu.js"></script>
+</body>
+</html>
